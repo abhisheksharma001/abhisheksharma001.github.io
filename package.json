@@ -1,0 +1,15 @@
+{
+  "name": "abhisheksharma001.github.io",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=esm --splitting --outdir=assets/js",
+    "serve": "python3 -m http.server 8741"
+  },
+  "devDependencies": {
+    "@fontsource-variable/hanken-grotesk": "^5.3.1",
+    "@fontsource-variable/pixelify-sans": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}

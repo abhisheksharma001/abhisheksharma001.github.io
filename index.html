@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abhishek Sharma, voice AI and agents</title>
+<meta name="description" content="Abhishek Sharma builds AI agents that answer the phone, plus open-source memory, testing and security tools for agents. Open to freelance.">
+<link rel="canonical" href="https://abhisheksharma001.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Abhishek Sharma, voice AI and agents">
+<meta property="og:description" content="A small voxel island where every building is a project.">
+<meta property="og:url" content="https://abhisheksharma001.github.io/">
+<meta property="og:image" content="https://abhisheksharma001.github.io/assets/img/still-day.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/webp" href="assets/img/contact.webp">
+<link rel="preload" href="assets/fonts/pixelify.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>
+  (() => { let t; try { t = localStorage.getItem("theme"); } catch {} document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "night" : "day"); })();
+</script>
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+<header class="nav">
+  <a class="brand" href="#top">Abhishek Sharma</a>
+  <nav aria-label="Main">
+    <a href="#projects">Projects</a>
+    <a href="#open-source">Open source</a>
+    <a href="https://github.com/abhisheksharma001">GitHub</a>
+    <button id="theme" type="button">Night</button>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-copy">
+      <h1>I build AI agents that answer the phone.</h1>
+      <p>Every building on this island is something I made. Pick one, or drag to look around.</p>
+      <p class="cta"><a class="btn" href="mailto:abhishekshar649@gmail.com">Email me</a> <a class="btn quiet" href="#projects">See projects</a></p>
+    </div>
+    <div class="stage">
+      <canvas id="island" role="img" aria-label="A voxel island with a red phone box, a castle, a vault guarded by a penguin, a smiling computer, a house under a storm cloud, a caged canary, a digging dog and a bar chart. Lit blocks travel along a path from the phone box."></canvas>
+      <div id="tags"></div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <h2>What is in the buildings</h2>
+    <div class="plots">
+      <article id="memory-kingdom" class="plot wide grass">
+        <img src="assets/img/memory-kingdom.webp" width="720" height="720" alt="Voxel castle with a red flag">
+        <div><h3>memory-kingdom</h3>
+        <p>Memory for Claude Code. It keeps reminders alive across sessions, and when you delete a recorded prompt it cleans the database file too. Early: you build it yourself.</p>
+        <p class="meta">Rust and SQLite</p>
+        <a href="https://github.com/abhisheksharma001/memory-kingdom">Open the memory-kingdom repo</a></div>
+      </article>
+      <article id="keyprompt" class="plot steel">
+        <img loading="lazy" src="assets/img/keyprompt.webp" width="720" height="720" alt="Voxel bank vault with a penguin on guard">
+        <div><h3>keyprompt</h3>
+        <p>Give an AI coding agent an API key without pasting it into the chat. The key goes from a browser card into your system keychain.</p>
+        <p class="meta">JavaScript, on npm</p>
+        <a href="https://github.com/abhisheksharma001/keyprompt">Open the keyprompt repo</a></div>
+      </article>
+      <article id="karen" class="plot pink">
+        <img loading="lazy" src="assets/img/karen.webp" width="720" height="720" alt="Voxel house under a storm cloud">
+        <div><h3>Karen</h3>
+        <p>A 9B model that plays a difficult phone caller, so a voice agent shows its bugs before a customer finds them. Code checks the agent's tool log for each bug.</p>
+        <p class="meta">Python, LoRA on Qwen3.5-9B</p>
+        <a href="https://github.com/abhisheksharma001/karen-open">Open the Karen repo</a>
+        <a href="https://huggingface.co/Abhishar649/karen-9b-lora">Get the model on Hugging Face</a></div>
+      </article>
+      <article id="deletion-canary" class="plot wide sand">
+        <img loading="lazy" src="assets/img/deletion-canary.webp" width="720" height="720" alt="Voxel canary in a cage">
+        <div><h3>deletion-canary</h3>
+        <p>You called delete(). Is the data gone? A Docker test you can rerun, showing what stays on disk in Mem0, Qdrant, LanceDB and my own tool.</p>
+        <p class="meta">Python and Docker</p>
+        <a href="https://github.com/abhisheksharma001/deletion-canary">Open the deletion-canary repo</a></div>
+      </article>
+      <article id="research-council" class="plot third sand">
+        <img loading="lazy" src="assets/img/research-council.webp" width="720" height="720" alt="Voxel dog digging up a bone">
+        <div><h3>research-council</h3>
+        <p>A Claude Code plugin that researches a hard problem before anyone writes code for it.</p>
+        <p class="meta">Python</p>
+        <a href="https://github.com/abhisheksharma001/research-council">Open the research-council repo</a></div>
+      </article>
+      <article id="graphify" class="plot third grass">
+        <img loading="lazy" src="assets/img/graphify.webp" width="720" height="720" alt="Voxel bar chart">
+        <div><h3>graphify</h3>
+        <p>Charts for Vapi voice agents: how calls ended, which tools failed, where transfers broke. Pre-alpha.</p>
+        <p class="meta">Rust</p>
+        <a href="https://github.com/abhisheksharma001/graphify">Open the graphify repo</a></div>
+      </article>
+      <article id="shiro" class="plot third steel">
+        <img loading="lazy" src="assets/img/shiro.webp" width="720" height="720" alt="Voxel computer with a smiling face">
+        <div><h3>shiro</h3>
+        <p>An agent that lives on your Mac, with sub-agents, local search and any model you choose. Alpha.</p>
+        <p class="meta">Swift</p>
+        <a href="https://github.com/abhisheksharma001/shiro">Open the shiro repo</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="open" id="open-source">
+    <h2><span id="pr-n">142</span> pull requests merged into other people's projects</h2>
+    <p>Each brick is one of them. My own repos and my employer's are not counted.</p>
+    <div id="wall" class="wall"></div>
+    <p id="brick" class="brick-note" aria-live="polite">Point at a brick to read its title. Click to open it on GitHub.</p>
+  </section>
+
+  <section class="year">
+    <h2>One year, one block per day</h2>
+    <div id="skyline" class="skyline"></div>
+    <p><span id="total">8,400</span> GitHub contributions in the last year. The tall end is recent.</p>
+  </section>
+
+  <section class="about">
+    <h2>How I got here</h2>
+    <div class="cols">
+      <p>I came to code from n8n workflows and prompt engineering, so I think in pipelines: a trigger, the tools, the checks, and a person who approves what matters.</p>
+      <p>At <a href="https://ellavox.ai">Ellavox.ai</a> I work on production voice agents for leasing, logistics, banking and healthcare teams in the US and Canada.</p>
+      <p>I also founded GrowLVL, an automation agency that has shipped more than 40 n8n workflows for over 14 clients.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <img loading="lazy" src="assets/img/contact.webp" width="720" height="720" alt="Red voxel phone box">
+    <div>
+      <h2>Need an agent that picks up?</h2>
+      <p>I take freelance work on voice agents and automation. Tell me what the calls are about.</p>
+      <p class="cta"><a class="btn" href="mailto:abhishekshar649@gmail.com">Email me</a> <a class="btn quiet" href="https://www.linkedin.com/in/abhishek-sharma-67999a324">LinkedIn</a></p>
+    </div>
+  </section>
+</main>
+<noscript><style>.stage{background:url(assets/img/still-day.png) center/contain no-repeat}</style></noscript>
+<script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
